@@ -1,4 +1,3 @@
-Welcome to the Wiki wiki!
 
 # 1. 새로운 페이지에 마크다운으로 Wiki 작성
 ![image](https://github.com/user-attachments/assets/67508589-9daf-4e3c-bbe7-2915417ca02e)
